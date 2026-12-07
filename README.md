@@ -2,6 +2,15 @@
 
 Welcome to use the code from our paper "Are VLMs Ready for Facial Action Coding? FACS-Bench for Diagnosing Action Unit Detection Failures".
 
+Yan Jiang<sup>1,2</sup>, Hao Yu<sup>1,2</sup>, Mengting Wei<sup>1,2</sup>, Licai Sun<sup>1,2</sup>, Hui Wei<sup>1,2</sup>, Haoyu Chen<sup>2</sup>, Guoying Zhao<sup>1,2,✉</sup>
+
+<sup>1</sup>ELLIS Institute Finland<br>
+<sup>2</sup>Center for Machine Vision and Signal Analysis (CMVS), University of Oulu<br>
+<sup>✉</sup>Corresponding author<br>
+{yan.jiang, guoying.zhao}@oulu.fi
+
+[Project Page](https://cv-ac.github.io/FACS-Bench)
+
 ![Overview of FACS-Bench](docs/assets/fig2.png)
 
 **Overview of FACS-Bench.** (a) Benchmark construction: target images are sampled from DISFA, BP4D, and BP4D+, each paired with a neutral reference of the same subject, and AU activations are divided into *Subtle* (intensity 1–2) and *Salient* (intensity 3–5). (b) Four-dimensional diagnosis: *Knowledge* (does the VLM know what the AU means?), *Grounding* (does it know where the AU appears?), *Reference* (can it use the neutral face for comparison?), and *Readout* (is the AU information in its visual features reflected in its answer?).
@@ -149,7 +158,7 @@ The code is released under the [MIT License](LICENSE). DISFA, BP4D, and BP4D+ ar
 ```bibtex
 @inproceedings{jiang2027facsbench,
   title     = {Are VLMs Ready for Facial Action Coding? FACS-Bench for Diagnosing Action Unit Detection Failures},
-  author    = {Jiang, Yan and Yu, Hao and Wei, Mengting and Sun, Licai and Wei, Hui and Chen, Haoyu and Zhao, Guoying},
+  author    = {Yan Jiang and Hao Yu and Mengting Wei and Licai Sun and Hui Wei and Haoyu Chen and Guoying Zhao},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
   year      = {2027}
 }
