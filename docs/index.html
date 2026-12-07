@@ -25,6 +25,14 @@
       h1.publication-title .title-line { white-space: normal; }
     }
     .author-note { font-size: 0.95rem; }
+    .venue { font-size: 1.25rem; font-weight: 700; margin: 0.75rem 0 1rem; }
+    .page-section { padding: 2rem 1.5rem; }
+    .page-section h2.title { margin-bottom: 1rem; }
+    .page-section p { text-align: justify; }
+    figure.fig { margin: 1.25rem auto; text-align: center; }
+    figure.fig img { max-width: 100%; height: auto; }
+    figure.fig.narrow img { max-width: 620px; width: 100%; }
+    figure.fig figcaption { font-size: 0.92rem; color: #555; margin-top: 0.5rem; text-align: center; }
   </style>
 </head>
 <body>
@@ -39,6 +47,8 @@
               <span class="title-line">Are VLMs Ready for Facial Action Coding?</span>
               <span class="title-line">FACS-Bench for Diagnosing Action Unit Detection Failures</span>
             </h1>
+
+            <div class="venue">AAAI 2027</div>
 
             <div class="is-size-5 publication-authors">
               <span class="author-block">Yan Jiang<sup>1,2</sup>,</span>
@@ -55,8 +65,95 @@
               <span class="author-block"><sup>2</sup>Center for Machine Vision and Signal Analysis (CMVS), University of Oulu</span>
               <br><span class="author-block author-note"><sup>&#9993;</sup>Corresponding author</span>
             </div>
+
+            <div class="is-size-6 publication-authors">
+              <span class="author-block">{yan.jiang, guoying.zhao}@oulu.fi</span>
+            </div>
+
+            <div class="publication-links" style="margin-top: 1rem;">
+              <span class="link-block">
+                <a href="https://github.com/CV-AC/FACS-Bench" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                  <span>Code</span>
+                </a>
+              </span>
+            </div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section page-section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3">Motivation</h2>
+      <div class="content">
+        <p>
+          Off-the-shelf vision-language models (VLMs) can be asked about any facial Action Unit (AU) in natural language, without task-specific training. But a wrong AU prediction alone does not tell us which capability is missing. A human FACS coder knows what the AU means, inspects the relevant facial region, compares the face with the subject's neutral state, and then gives the final rating. FACS-Bench abstracts this process into four dimensions, <i>Knowledge</i>, <i>Grounding</i>, <i>Reference</i>, and <i>Readout</i>, and diagnoses VLMs along each of them.
+        </p>
+        <figure class="fig narrow">
+          <img src="assets/teaser.png" alt="Motivation of FACS-Bench">
+          <figcaption>A wrong AU prediction alone does not reveal the limiting capability. FACS-Bench diagnoses four dimensions inspired by expert FACS coding.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section page-section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3">Overview</h2>
+      <div class="content">
+        <p>
+          FACS-Bench is built from DISFA, BP4D, and BP4D+ and covers 14 AUs across the upper, middle, and lower face. Each target image is paired with a neutral reference of the same subject, and AU activations are divided into <i>Subtle</i> (intensity 1&ndash;2) and <i>Salient</i> (intensity 3&ndash;5). Four controlled tasks evaluate the four dimensions:
+        </p>
+        <ul>
+          <li><b>Knowledge</b>: does the VLM know what the AU code means? (text-only multiple choice)</li>
+          <li><b>Grounding</b>: does it know where the AU appears? (choose the AU's region among four boxes on the face)</li>
+          <li><b>Reference</b>: can it use the subject's neutral face for comparison? (matched vs. mismatched neutral reference)</li>
+          <li><b>Readout</b>: is the AU information in its frozen visual features reflected in its answer? (linear probe vs. native prediction)</li>
+        </ul>
+        <figure class="fig">
+          <img src="assets/fig2.png" alt="Overview of FACS-Bench">
+          <figcaption>(a) Benchmark construction. (b) Four-dimensional diagnosis in FACS-Bench.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section page-section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3">Experimental Results</h2>
+      <div class="content">
+        <p>
+          We evaluate 15 open-source and two closed-source VLMs. All 17 models perform worse on <i>Subtle</i> than on <i>Salient</i> activations, with an average gap of 19.99 F1 points. Gemini-3.5-Flash achieves the best results (45.50 / 76.70 F1), and strength in one dimension does not ensure a correct AU judgement.
+        </p>
+        <figure class="fig">
+          <img src="assets/table1.png" alt="Capability-level results on FACS-Bench">
+          <figcaption>Capability-level results on FACS-Bench. The best closed-source and open-source results are in bold and underlined, respectively.</figcaption>
+        </figure>
+
+        <p>
+          <b>Neutral references.</b> A matched neutral face changes performance by &minus;13.37 to +13.85 F1 points on <i>Subtle</i> AUs and by &minus;20.79 to +13.74 on <i>Salient</i> AUs. Access to a subject-specific neutral face is not equivalent to using it effectively.
+        </p>
+        <figure class="fig narrow">
+          <img src="assets/fig3.png" alt="Effect of neutral-frame identity">
+          <figcaption>Change in F1 relative to <i>Solo</i> with a matched or a mismatched neutral reference.</figcaption>
+        </figure>
+
+        <p>
+          <b>Readout.</b> On <i>Salient</i> AUs, linear probes on frozen visual features carry 0.354 bits of label information, compared with 0.188 bits from native VLM predictions. On <i>Subtle</i> AUs, both readers remain weak (0.096 vs. 0.053 bits).
+        </p>
+        <figure class="fig narrow">
+          <img src="assets/fig4.png" alt="Readout accessibility of frozen VLM representations">
+          <figcaption>Usable AU information from native VLM predictions and from linear probes.</figcaption>
+        </figure>
+
+        <p>
+          <b>Few labels.</b> On <i>Salient</i> AUs, the probe reaches 56.2 F1 with only 32 labels per AU and 72.8 F1 with the full training set. On <i>Subtle</i> AUs, it reaches only 49.8 F1 even with the full training set.
+        </p>
+        <figure class="fig">
+          <img src="assets/fig5.png" alt="Label efficiency of AU-specific linear probes">
+          <figcaption>Mean F1 of AU-specific linear probes versus the number of labels per AU.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
