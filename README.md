@@ -4,27 +4,11 @@ Welcome to use the code from our paper "Are VLMs Ready for Facial Action Coding?
 
 ![Overview of FACS-Bench](docs/assets/fig2.png)
 
-| Model | Solo Subtle | Solo Salient | Knowledge | Grounding Subtle | Grounding Salient | Reference Subtle | Reference Salient | Readout Subtle | Readout Salient |
-|---|---|---|---|---|---|---|---|---|---|
-| Llama-4-Scout | 28.91 | 50.93 | 35.71 | 80.98 | 84.83 | 42.76 | 64.67 | +0.45 | +8.65 |
-| MedGemma-4B | 30.54 | 36.35 | 19.64 | 48.91 | 52.23 | 38.97 | 40.41 | +13.08 | +39.93 |
-| MedGemma-27B | 10.70 | 23.96 | 42.86 | 41.84 | 44.50 | 15.90 | 33.44 | +8.02 | +22.84 |
-| InternVL3.5-8B | 19.80 | 33.11 | 25.00 | 68.72 | 70.88 | 10.77 | 16.87 | +8.29 | +41.56 |
-| InternVL3.5-14B | 31.63 | 53.50 | 35.71 | 78.48 | 78.95 | 32.95 | 58.29 | +2.40 | +18.30 |
-| InternVL3.5-38B | 28.44 | 42.29 | 51.79 | 86.54 | 88.87 | 27.90 | 45.35 | +5.09 | +25.63 |
-| Gemma-3-4B | 38.84 | 44.83 | 23.21 | 52.36 | 56.47 | 40.40 | 48.98 | +10.41 | +34.85 |
-| Gemma-3-12B | 19.72 | 40.56 | 30.36 | 72.01 | 74.92 | 19.78 | 40.66 | +8.87 | +31.49 |
-| Gemma-4-E4B | 10.81 | 35.44 | 30.36 | 62.88 | 67.90 | 14.57 | 29.51 | +8.54 | +28.14 |
-| Qwen2.5-VL-7B | 34.99 | 63.32 | 35.71 | 61.41 | 62.82 | 21.62 | 42.53 | +4.30 | +13.50 |
-| Qwen2.5-VL-32B | 31.86 | 61.04 | 39.29 | 77.73 | 79.20 | 32.58 | 62.37 | +2.59 | +9.19 |
-| Qwen2.5-VL-72B | 37.58 | 59.26 | 50.00 | 80.47 | 82.98 | 44.66 | 64.63 | −2.45 | +0.97 |
-| Qwen3-VL-8B | 32.00 | 55.18 | 23.21 | 76.70 | 80.46 | 38.47 | 62.78 | +5.61 | +12.17 |
-| Qwen3.5-35B-A3B | 38.73 | 65.64 | 58.93 | 83.17 | 85.76 | 37.98 | 60.17 | +4.40 | +14.95 |
-| Qwen3.6-27B | 30.31 | 54.61 | 60.71 | 80.47 | 83.32 | 40.60 | 64.45 | +0.07 | +3.89 |
-| Gemini-3.5-Flash | 45.50 | 76.70 | 100.00 | 96.50 | 97.40 | 47.50 | 77.50 | – | – |
-| GPT-5.4-mini | 43.93 | 57.43 | 96.43 | 66.62 | 67.06 | 45.76 | 52.48 | – | – |
+**Overview of FACS-Bench.** (a) Benchmark construction: target images are sampled from DISFA, BP4D, and BP4D+, each paired with a neutral reference of the same subject, and AU activations are divided into *Subtle* (intensity 1–2) and *Salient* (intensity 3–5). (b) Four-dimensional diagnosis: *Knowledge* (does the VLM know what the AU means?), *Grounding* (does it know where the AU appears?), *Reference* (can it use the neutral face for comparison?), and *Readout* (is the AU information in its visual features reflected in its answer?).
 
-Solo and Reference: mean per-AU F1 (%). Knowledge and Grounding: accuracy (%). Readout: readout gap Δ (×100).
+![Capability-level results on FACS-Bench](docs/assets/table1.png)
+
+**Capability-level results on FACS-Bench.** *Solo* and *Reference* report mean per-AU F1 (%), with the change relative to *Solo* in parentheses. *Knowledge* and *Grounding* report accuracy (%). *Readout* reports the readout gap Δ (×100). The best closed-source and open-source results are in bold and underlined, respectively.
 
 ## How to start
 
