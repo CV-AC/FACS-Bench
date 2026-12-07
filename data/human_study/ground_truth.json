@@ -1,0 +1,1122 @@
+{
+ "T0001": {
+  "binary_label": 1,
+  "intensity": 2,
+  "facs_level": "B-Slight"
+ },
+ "T0002": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0003": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0004": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0005": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0006": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0007": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0008": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0009": {
+  "binary_label": 1,
+  "intensity": 2,
+  "facs_level": "B-Slight"
+ },
+ "T0010": {
+  "binary_label": 1,
+  "intensity": 2,
+  "facs_level": "B-Slight"
+ },
+ "T0011": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0012": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0013": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0014": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0015": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0016": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0017": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0018": {
+  "binary_label": 1,
+  "intensity": 2,
+  "facs_level": "B-Slight"
+ },
+ "T0019": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0020": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0021": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0022": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0023": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0024": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0025": {
+  "binary_label": 1,
+  "intensity": 2,
+  "facs_level": "B-Slight"
+ },
+ "T0026": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0027": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0028": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0029": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0030": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0031": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0032": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0033": {
+  "binary_label": 1,
+  "intensity": 2,
+  "facs_level": "B-Slight"
+ },
+ "T0034": {
+  "binary_label": 1,
+  "intensity": 2,
+  "facs_level": "B-Slight"
+ },
+ "T0035": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0036": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0037": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0038": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0039": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0040": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0041": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0042": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0043": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0044": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0045": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0046": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0047": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0048": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0049": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0050": {
+  "binary_label": 1,
+  "intensity": 2,
+  "facs_level": "B-Slight"
+ },
+ "T0051": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0052": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0053": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0054": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0055": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0056": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0057": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0058": {
+  "binary_label": 1,
+  "intensity": 2,
+  "facs_level": "B-Slight"
+ },
+ "T0059": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0060": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0061": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0062": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0063": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0064": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0065": {
+  "binary_label": 1,
+  "intensity": 2,
+  "facs_level": "B-Slight"
+ },
+ "T0066": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0067": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0068": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0069": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0070": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0071": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0072": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0073": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0074": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0075": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0076": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0077": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0078": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0079": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0080": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0081": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0082": {
+  "binary_label": 1,
+  "intensity": 2,
+  "facs_level": "B-Slight"
+ },
+ "T0083": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0084": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0085": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0086": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0087": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0088": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0089": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0090": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0091": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0092": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0093": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0094": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0095": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0096": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0097": {
+  "binary_label": 1,
+  "intensity": 2,
+  "facs_level": "B-Slight"
+ },
+ "T0098": {
+  "binary_label": 1,
+  "intensity": 2,
+  "facs_level": "B-Slight"
+ },
+ "T0099": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0100": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0101": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0102": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0103": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0104": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0105": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0106": {
+  "binary_label": 1,
+  "intensity": 1,
+  "facs_level": "A-Trace"
+ },
+ "T0107": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0108": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0109": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0110": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0111": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0112": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0113": {
+  "binary_label": 1,
+  "intensity": 5,
+  "facs_level": "E-Maximum"
+ },
+ "T0114": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0115": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0116": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0117": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0118": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0119": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0120": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0121": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0122": {
+  "binary_label": 1,
+  "intensity": 4,
+  "facs_level": "D-Severe"
+ },
+ "T0123": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0124": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0125": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0126": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0127": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0128": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0129": {
+  "binary_label": 1,
+  "intensity": 5,
+  "facs_level": "E-Maximum"
+ },
+ "T0130": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0131": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0132": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0133": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0134": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0135": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0136": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0137": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0138": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0139": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0140": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0141": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0142": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0143": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0144": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0145": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0146": {
+  "binary_label": 1,
+  "intensity": 4,
+  "facs_level": "D-Severe"
+ },
+ "T0147": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0148": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0149": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0150": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0151": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0152": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0153": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0154": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0155": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0156": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0157": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0158": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0159": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0160": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0161": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0162": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0163": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0164": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0165": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0166": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0167": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0168": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0169": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0170": {
+  "binary_label": 1,
+  "intensity": 4,
+  "facs_level": "D-Severe"
+ },
+ "T0171": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0172": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0173": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0174": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0175": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0176": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0177": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0178": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0179": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0180": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0181": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0182": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0183": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0184": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0185": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0186": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0187": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0188": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0189": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0190": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0191": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0192": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0193": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0194": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0195": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0196": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0197": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0198": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0199": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0200": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0201": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0202": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0203": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0204": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0205": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0206": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0207": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0208": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0209": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0210": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0211": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0212": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0213": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0214": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0215": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0216": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0217": {
+  "binary_label": 1,
+  "intensity": 3,
+  "facs_level": "C-Marked"
+ },
+ "T0218": {
+  "binary_label": 1,
+  "intensity": 5,
+  "facs_level": "E-Maximum"
+ },
+ "T0219": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0220": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0221": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0222": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0223": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ },
+ "T0224": {
+  "binary_label": 0,
+  "intensity": 0,
+  "facs_level": "None"
+ }
+}

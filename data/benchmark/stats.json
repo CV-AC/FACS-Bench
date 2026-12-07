@@ -1,0 +1,274 @@
+{
+  "subtle_train": {
+    "total": 10080,
+    "positive": 2520,
+    "negative": 7560,
+    "per_au": {
+      "AU1": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU2": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU4": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU5": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU6": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU9": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU10": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU12": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU14": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU15": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU17": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU20": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU25": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU26": {
+        "positive": 180,
+        "negative": 540
+      }
+    },
+    "per_dataset": {
+      "disfa": 6890,
+      "bp4d": 1529,
+      "bp4dplus": 1661
+    }
+  },
+  "subtle_test": {
+    "total": 2520,
+    "positive": 630,
+    "negative": 1890,
+    "per_au": {
+      "AU1": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU2": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU4": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU5": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU6": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU9": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU10": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU12": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU14": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU15": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU17": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU20": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU25": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU26": {
+        "positive": 45,
+        "negative": 135
+      }
+    },
+    "per_dataset": {
+      "disfa": 1727,
+      "bp4d": 627,
+      "bp4dplus": 166
+    }
+  },
+  "salient_train": {
+    "total": 9596,
+    "positive": 2399,
+    "negative": 7197,
+    "per_au": {
+      "AU1": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU2": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU4": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU5": {
+        "positive": 88,
+        "negative": 264
+      },
+      "AU6": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU9": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU10": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU12": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU14": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU15": {
+        "positive": 151,
+        "negative": 453
+      },
+      "AU17": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU20": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU25": {
+        "positive": 180,
+        "negative": 540
+      },
+      "AU26": {
+        "positive": 180,
+        "negative": 540
+      }
+    },
+    "per_dataset": {
+      "disfa": 6387,
+      "bp4d": 2258,
+      "bp4dplus": 951
+    }
+  },
+  "salient_test": {
+    "total": 2380,
+    "positive": 595,
+    "negative": 1785,
+    "per_au": {
+      "AU1": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU2": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU4": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU5": {
+        "positive": 10,
+        "negative": 30
+      },
+      "AU6": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU9": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU10": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU12": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU14": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU15": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU17": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU20": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU25": {
+        "positive": 45,
+        "negative": 135
+      },
+      "AU26": {
+        "positive": 45,
+        "negative": 135
+      }
+    },
+    "per_dataset": {
+      "disfa": 1632,
+      "bp4d": 666,
+      "bp4dplus": 82
+    }
+  }
+}

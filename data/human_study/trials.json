@@ -1,0 +1,2248 @@
+{
+ "meta": {
+  "description": "Evaluation subset shared by the human annotators and the VLMs: 8 image-AU pairs (2 positive + 6 negative) per AU and activation regime, 224 trials, in presentation order. Labels are kept separately in ground_truth.json and are never shown to annotators. `neutral_frame_key` is the reference shown in this study: a frame re-verified to have intensity 0 for every AU annotated in its dataset (for 10 trials of BP4D+ subjects it differs from the benchmark's matched reference).",
+  "n_trials": 224
+ },
+ "trials": [
+  {
+   "trial_id": "T0118",
+   "sample_id": "disfa_SN029_AU1_salient_SN029_259_neg",
+   "au": "AU1",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/259.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0010",
+   "sample_id": "disfa_SN028_AU2_subtle_SN028_858_pos",
+   "au": "AU2",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/858.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0135",
+   "sample_id": "disfa_SN028_AU4_salient_SN028_3665_neg",
+   "au": "AU4",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/3665.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0136",
+   "sample_id": "disfa_SN029_AU4_salient_SN029_2536_neg",
+   "au": "AU4",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2536.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0177",
+   "sample_id": "bp4d_F023_AU14_salient_F023_T8_119_pos",
+   "au": "AU14",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "F023",
+   "frame_key": "F023/T8/119.jpg",
+   "neutral_frame_key": "F023/T2/1598.jpg"
+  },
+  {
+   "trial_id": "T0105",
+   "sample_id": "disfa_SN031_AU26_subtle_SN031_1654_pos",
+   "au": "AU26",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/1654.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0083",
+   "sample_id": "disfa_SN028_AU17_subtle_SN028_3823_neg",
+   "au": "AU17",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/3823.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0140",
+   "sample_id": "disfa_SN029_AU5_salient_SN029_1264_neg",
+   "au": "AU5",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/1264.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0212",
+   "sample_id": "disfa_SN029_AU25_salient_SN029_4555_neg",
+   "au": "AU25",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/4555.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0039",
+   "sample_id": "bp4d_M002_AU6_subtle_M002_T1_592_neg",
+   "au": "AU6",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M002",
+   "frame_key": "M002/T1/592.jpg",
+   "neutral_frame_key": "M002/T1/296.jpg"
+  },
+  {
+   "trial_id": "T0013",
+   "sample_id": "disfa_SN032_AU2_subtle_SN032_600_neg",
+   "au": "AU2",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/600.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0016",
+   "sample_id": "disfa_SN029_AU2_subtle_SN029_49_neg",
+   "au": "AU2",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/49.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0090",
+   "sample_id": "disfa_SN032_AU20_subtle_SN032_3862_pos",
+   "au": "AU20",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/3862.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0098",
+   "sample_id": "disfa_SN032_AU25_subtle_SN032_2450_pos",
+   "au": "AU25",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/2450.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0114",
+   "sample_id": "disfa_SN030_AU1_salient_SN030_1276_pos",
+   "au": "AU1",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/1276.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0223",
+   "sample_id": "disfa_SN028_AU26_salient_SN028_1232_neg",
+   "au": "AU26",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/1232.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0194",
+   "sample_id": "bp4d_M001_AU17_salient_M001_T2_18_pos",
+   "au": "AU17",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M001",
+   "frame_key": "M001/T2/18.jpg",
+   "neutral_frame_key": "M001/T2/369.jpg"
+  },
+  {
+   "trial_id": "T0080",
+   "sample_id": "disfa_SN028_AU15_subtle_SN028_3881_neg",
+   "au": "AU15",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/3881.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0004",
+   "sample_id": "disfa_SN029_AU1_subtle_SN029_3786_neg",
+   "au": "AU1",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/3786.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0219",
+   "sample_id": "disfa_SN028_AU26_salient_SN028_3353_neg",
+   "au": "AU26",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/3353.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0148",
+   "sample_id": "disfa_SN030_AU6_salient_SN030_492_neg",
+   "au": "AU6",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/492.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0074",
+   "sample_id": "disfa_SN029_AU15_subtle_SN029_3923_pos",
+   "au": "AU15",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/3923.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0155",
+   "sample_id": "disfa_SN029_AU9_salient_SN029_3740_neg",
+   "au": "AU9",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/3740.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0095",
+   "sample_id": "disfa_SN032_AU20_subtle_SN032_2380_neg",
+   "au": "AU20",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/2380.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0053",
+   "sample_id": "bp4d_F023_AU10_subtle_F023_T5_524_neg",
+   "au": "AU10",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "F023",
+   "frame_key": "F023/T5/524.jpg",
+   "neutral_frame_key": "F023/T2/1598.jpg"
+  },
+  {
+   "trial_id": "T0210",
+   "sample_id": "disfa_SN028_AU25_salient_SN028_1691_pos",
+   "au": "AU25",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/1691.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0218",
+   "sample_id": "disfa_SN028_AU26_salient_SN028_4594_pos",
+   "au": "AU26",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/4594.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0003",
+   "sample_id": "disfa_SN031_AU1_subtle_SN031_455_neg",
+   "au": "AU1",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/455.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0129",
+   "sample_id": "disfa_SN031_AU4_salient_SN031_4840_pos",
+   "au": "AU4",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/4840.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0156",
+   "sample_id": "disfa_SN030_AU9_salient_SN030_3999_neg",
+   "au": "AU9",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/3999.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0161",
+   "sample_id": "bp4dplus_F079_AU10_salient_F079_T7_396_pos",
+   "au": "AU10",
+   "regime": "salient",
+   "dataset": "bp4dplus",
+   "subject_id": "F079",
+   "frame_key": "F079/T7/396.jpg",
+   "neutral_frame_key": "F079/T1/822.jpg"
+  },
+  {
+   "trial_id": "T0077",
+   "sample_id": "disfa_SN031_AU15_subtle_SN031_395_neg",
+   "au": "AU15",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/395.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0001",
+   "sample_id": "disfa_SN031_AU1_subtle_SN031_2687_pos",
+   "au": "AU1",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/2687.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0096",
+   "sample_id": "disfa_SN031_AU20_subtle_SN031_944_neg",
+   "au": "AU20",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/944.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0224",
+   "sample_id": "disfa_SN032_AU26_salient_SN032_3444_neg",
+   "au": "AU26",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/3444.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0052",
+   "sample_id": "bp4dplus_F082_AU10_subtle_F082_T6_89_neg",
+   "au": "AU10",
+   "regime": "subtle",
+   "dataset": "bp4dplus",
+   "subject_id": "F082",
+   "frame_key": "F082/T6/89.jpg",
+   "neutral_frame_key": "F082/T6/80.jpg"
+  },
+  {
+   "trial_id": "T0108",
+   "sample_id": "disfa_SN029_AU26_subtle_SN029_1562_neg",
+   "au": "AU26",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/1562.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0173",
+   "sample_id": "bp4dplus_M055_AU12_salient_M055_T7_620_neg",
+   "au": "AU12",
+   "regime": "salient",
+   "dataset": "bp4dplus",
+   "subject_id": "M055",
+   "frame_key": "M055/T7/620.jpg",
+   "neutral_frame_key": "M055/T7/623.jpg"
+  },
+  {
+   "trial_id": "T0043",
+   "sample_id": "disfa_SN031_AU9_subtle_SN031_1720_neg",
+   "au": "AU9",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/1720.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0015",
+   "sample_id": "disfa_SN028_AU2_subtle_SN028_4171_neg",
+   "au": "AU2",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/4171.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0056",
+   "sample_id": "bp4d_M016_AU10_subtle_M016_T1_593_neg",
+   "au": "AU10",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M016",
+   "frame_key": "M016/T1/593.jpg",
+   "neutral_frame_key": "M016/T1/505.jpg"
+  },
+  {
+   "trial_id": "T0209",
+   "sample_id": "disfa_SN032_AU25_salient_SN032_1854_pos",
+   "au": "AU25",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/1854.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0133",
+   "sample_id": "disfa_SN031_AU4_salient_SN031_530_neg",
+   "au": "AU4",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/530.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0160",
+   "sample_id": "disfa_SN029_AU9_salient_SN029_2385_neg",
+   "au": "AU9",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2385.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0049",
+   "sample_id": "bp4d_M002_AU10_subtle_M002_T5_1102_pos",
+   "au": "AU10",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M002",
+   "frame_key": "M002/T5/1102.jpg",
+   "neutral_frame_key": "M002/T1/296.jpg"
+  },
+  {
+   "trial_id": "T0151",
+   "sample_id": "bp4d_M017_AU6_salient_M017_T1_525_neg",
+   "au": "AU6",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M017",
+   "frame_key": "M017/T1/525.jpg",
+   "neutral_frame_key": "M017/T2/1337.jpg"
+  },
+  {
+   "trial_id": "T0024",
+   "sample_id": "disfa_SN030_AU4_subtle_SN030_4757_neg",
+   "au": "AU4",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/4757.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0069",
+   "sample_id": "bp4d_F023_AU14_subtle_F023_T3_132_neg",
+   "au": "AU14",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "F023",
+   "frame_key": "F023/T3/132.jpg",
+   "neutral_frame_key": "F023/T2/1598.jpg"
+  },
+  {
+   "trial_id": "T0152",
+   "sample_id": "bp4d_M002_AU6_salient_M002_T6_522_neg",
+   "au": "AU6",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M002",
+   "frame_key": "M002/T6/522.jpg",
+   "neutral_frame_key": "M002/T1/296.jpg"
+  },
+  {
+   "trial_id": "T0025",
+   "sample_id": "disfa_SN032_AU5_subtle_SN032_934_pos",
+   "au": "AU5",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/934.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0102",
+   "sample_id": "disfa_SN029_AU25_subtle_SN029_2250_neg",
+   "au": "AU25",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2250.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0205",
+   "sample_id": "disfa_SN029_AU20_salient_SN029_2379_neg",
+   "au": "AU20",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2379.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0221",
+   "sample_id": "disfa_SN030_AU26_salient_SN030_3158_neg",
+   "au": "AU26",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/3158.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0107",
+   "sample_id": "disfa_SN032_AU26_subtle_SN032_3047_neg",
+   "au": "AU26",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/3047.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0017",
+   "sample_id": "disfa_SN032_AU4_subtle_SN032_2405_pos",
+   "au": "AU4",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/2405.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0187",
+   "sample_id": "disfa_SN028_AU15_salient_SN028_2786_neg",
+   "au": "AU15",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/2786.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0122",
+   "sample_id": "disfa_SN032_AU2_salient_SN032_1048_pos",
+   "au": "AU2",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/1048.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0091",
+   "sample_id": "disfa_SN031_AU20_subtle_SN031_1184_neg",
+   "au": "AU20",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/1184.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0214",
+   "sample_id": "disfa_SN031_AU25_salient_SN031_3628_neg",
+   "au": "AU25",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/3628.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0041",
+   "sample_id": "disfa_SN029_AU9_subtle_SN029_1524_pos",
+   "au": "AU9",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/1524.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0109",
+   "sample_id": "disfa_SN031_AU26_subtle_SN031_1921_neg",
+   "au": "AU26",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/1921.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0175",
+   "sample_id": "disfa_SN031_AU12_salient_SN031_4046_neg",
+   "au": "AU12",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/4046.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0007",
+   "sample_id": "disfa_SN031_AU1_subtle_SN031_3331_neg",
+   "au": "AU1",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/3331.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0204",
+   "sample_id": "disfa_SN028_AU20_salient_SN028_2473_neg",
+   "au": "AU20",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/2473.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0142",
+   "sample_id": "disfa_SN029_AU5_salient_SN029_2481_neg",
+   "au": "AU5",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2481.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0086",
+   "sample_id": "bp4d_F023_AU17_subtle_F023_T2_1277_neg",
+   "au": "AU17",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "F023",
+   "frame_key": "F023/T2/1277.jpg",
+   "neutral_frame_key": "F023/T2/1598.jpg"
+  },
+  {
+   "trial_id": "T0059",
+   "sample_id": "disfa_SN029_AU12_subtle_SN029_4539_neg",
+   "au": "AU12",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/4539.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0124",
+   "sample_id": "disfa_SN030_AU2_salient_SN030_1983_neg",
+   "au": "AU2",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/1983.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0169",
+   "sample_id": "bp4dplus_F081_AU12_salient_F081_T6_301_pos",
+   "au": "AU12",
+   "regime": "salient",
+   "dataset": "bp4dplus",
+   "subject_id": "F081",
+   "frame_key": "F081/T6/301.jpg",
+   "neutral_frame_key": "F081/T8/1500.jpg"
+  },
+  {
+   "trial_id": "T0144",
+   "sample_id": "disfa_SN029_AU5_salient_SN029_2346_neg",
+   "au": "AU5",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2346.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0067",
+   "sample_id": "bp4d_M017_AU14_subtle_M017_T3_134_neg",
+   "au": "AU14",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M017",
+   "frame_key": "M017/T3/134.jpg",
+   "neutral_frame_key": "M017/T2/1337.jpg"
+  },
+  {
+   "trial_id": "T0027",
+   "sample_id": "disfa_SN030_AU5_subtle_SN030_2399_neg",
+   "au": "AU5",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/2399.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0220",
+   "sample_id": "disfa_SN032_AU26_salient_SN032_3214_neg",
+   "au": "AU26",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/3214.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0078",
+   "sample_id": "disfa_SN030_AU15_subtle_SN030_35_neg",
+   "au": "AU15",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/35.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0203",
+   "sample_id": "disfa_SN030_AU20_salient_SN030_4348_neg",
+   "au": "AU20",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/4348.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0121",
+   "sample_id": "disfa_SN028_AU2_salient_SN028_878_pos",
+   "au": "AU2",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/878.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0009",
+   "sample_id": "disfa_SN029_AU2_subtle_SN029_2421_pos",
+   "au": "AU2",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2421.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0198",
+   "sample_id": "bp4d_F022_AU17_salient_F022_T3_137_neg",
+   "au": "AU17",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "F022",
+   "frame_key": "F022/T3/137.jpg",
+   "neutral_frame_key": "F022/T2/639.jpg"
+  },
+  {
+   "trial_id": "T0063",
+   "sample_id": "bp4d_F023_AU12_subtle_F023_T1_391_neg",
+   "au": "AU12",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "F023",
+   "frame_key": "F023/T1/391.jpg",
+   "neutral_frame_key": "F023/T2/1598.jpg"
+  },
+  {
+   "trial_id": "T0111",
+   "sample_id": "disfa_SN028_AU26_subtle_SN028_2939_neg",
+   "au": "AU26",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/2939.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0006",
+   "sample_id": "disfa_SN032_AU1_subtle_SN032_3555_neg",
+   "au": "AU1",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/3555.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0046",
+   "sample_id": "disfa_SN032_AU9_subtle_SN032_3675_neg",
+   "au": "AU9",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/3675.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0062",
+   "sample_id": "bp4d_M017_AU12_subtle_M017_T6_1032_neg",
+   "au": "AU12",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M017",
+   "frame_key": "M017/T6/1032.jpg",
+   "neutral_frame_key": "M017/T2/1337.jpg"
+  },
+  {
+   "trial_id": "T0188",
+   "sample_id": "disfa_SN031_AU15_salient_SN031_495_neg",
+   "au": "AU15",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/495.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0097",
+   "sample_id": "disfa_SN029_AU25_subtle_SN029_1366_pos",
+   "au": "AU25",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/1366.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0087",
+   "sample_id": "bp4d_M002_AU17_subtle_M002_T4_844_neg",
+   "au": "AU17",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M002",
+   "frame_key": "M002/T4/844.jpg",
+   "neutral_frame_key": "M002/T1/296.jpg"
+  },
+  {
+   "trial_id": "T0176",
+   "sample_id": "disfa_SN028_AU12_salient_SN028_4177_neg",
+   "au": "AU12",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/4177.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0023",
+   "sample_id": "disfa_SN028_AU4_subtle_SN028_4225_neg",
+   "au": "AU4",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/4225.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0137",
+   "sample_id": "disfa_SN029_AU5_salient_SN029_4535_pos",
+   "au": "AU5",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/4535.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0058",
+   "sample_id": "bp4d_F022_AU12_subtle_F022_T1_1185_pos",
+   "au": "AU12",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "F022",
+   "frame_key": "F022/T1/1185.jpg",
+   "neutral_frame_key": "F022/T2/639.jpg"
+  },
+  {
+   "trial_id": "T0208",
+   "sample_id": "disfa_SN029_AU20_salient_SN029_1161_neg",
+   "au": "AU20",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/1161.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0103",
+   "sample_id": "disfa_SN031_AU25_subtle_SN031_1140_neg",
+   "au": "AU25",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/1140.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0216",
+   "sample_id": "disfa_SN030_AU25_salient_SN030_4132_neg",
+   "au": "AU25",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/4132.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0088",
+   "sample_id": "bp4d_M001_AU17_subtle_M001_T4_1079_neg",
+   "au": "AU17",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M001",
+   "frame_key": "M001/T4/1079.jpg",
+   "neutral_frame_key": "M001/T2/369.jpg"
+  },
+  {
+   "trial_id": "T0189",
+   "sample_id": "disfa_SN030_AU15_salient_SN030_4633_neg",
+   "au": "AU15",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/4633.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0031",
+   "sample_id": "disfa_SN031_AU5_subtle_SN031_1494_neg",
+   "au": "AU5",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/1494.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0171",
+   "sample_id": "bp4d_M016_AU12_salient_M016_T1_553_neg",
+   "au": "AU12",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M016",
+   "frame_key": "M016/T1/553.jpg",
+   "neutral_frame_key": "M016/T1/505.jpg"
+  },
+  {
+   "trial_id": "T0154",
+   "sample_id": "disfa_SN029_AU9_salient_SN029_1713_pos",
+   "au": "AU9",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/1713.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0128",
+   "sample_id": "disfa_SN030_AU2_salient_SN030_4603_neg",
+   "au": "AU2",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/4603.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0113",
+   "sample_id": "disfa_SN032_AU1_salient_SN032_973_pos",
+   "au": "AU1",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/973.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0162",
+   "sample_id": "bp4d_M002_AU10_salient_M002_T6_879_pos",
+   "au": "AU10",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M002",
+   "frame_key": "M002/T6/879.jpg",
+   "neutral_frame_key": "M002/T1/296.jpg"
+  },
+  {
+   "trial_id": "T0012",
+   "sample_id": "disfa_SN031_AU2_subtle_SN031_1605_neg",
+   "au": "AU2",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/1605.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0066",
+   "sample_id": "bp4d_M016_AU14_subtle_M016_T7_1162_pos",
+   "au": "AU14",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M016",
+   "frame_key": "M016/T7/1162.jpg",
+   "neutral_frame_key": "M016/T1/505.jpg"
+  },
+  {
+   "trial_id": "T0184",
+   "sample_id": "bp4d_M018_AU14_salient_M018_T8_2_neg",
+   "au": "AU14",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M018",
+   "frame_key": "M018/T8/2.jpg",
+   "neutral_frame_key": "M018/T6/657.jpg"
+  },
+  {
+   "trial_id": "T0060",
+   "sample_id": "disfa_SN032_AU12_subtle_SN032_565_neg",
+   "au": "AU12",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/565.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0170",
+   "sample_id": "bp4d_F022_AU12_salient_F022_T4_1123_pos",
+   "au": "AU12",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "F022",
+   "frame_key": "F022/T4/1123.jpg",
+   "neutral_frame_key": "F022/T2/639.jpg"
+  },
+  {
+   "trial_id": "T0038",
+   "sample_id": "bp4d_F022_AU6_subtle_F022_T7_672_neg",
+   "au": "AU6",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "F022",
+   "frame_key": "F022/T7/672.jpg",
+   "neutral_frame_key": "F022/T2/639.jpg"
+  },
+  {
+   "trial_id": "T0164",
+   "sample_id": "bp4d_F023_AU10_salient_F023_T1_369_neg",
+   "au": "AU10",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "F023",
+   "frame_key": "F023/T1/369.jpg",
+   "neutral_frame_key": "F023/T2/1598.jpg"
+  },
+  {
+   "trial_id": "T0126",
+   "sample_id": "disfa_SN029_AU2_salient_SN029_3675_neg",
+   "au": "AU2",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/3675.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0127",
+   "sample_id": "disfa_SN028_AU2_salient_SN028_4561_neg",
+   "au": "AU2",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/4561.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0029",
+   "sample_id": "disfa_SN028_AU5_subtle_SN028_1351_neg",
+   "au": "AU5",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/1351.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0134",
+   "sample_id": "disfa_SN030_AU4_salient_SN030_3436_neg",
+   "au": "AU4",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/3436.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0197",
+   "sample_id": "bp4d_M016_AU17_salient_M016_T6_968_neg",
+   "au": "AU17",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M016",
+   "frame_key": "M016/T6/968.jpg",
+   "neutral_frame_key": "M016/T1/505.jpg"
+  },
+  {
+   "trial_id": "T0131",
+   "sample_id": "disfa_SN029_AU4_salient_SN029_1753_neg",
+   "au": "AU4",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/1753.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0100",
+   "sample_id": "disfa_SN030_AU25_subtle_SN030_3340_neg",
+   "au": "AU25",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/3340.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0084",
+   "sample_id": "bp4dplus_F079_AU17_subtle_F079_T1_799_neg",
+   "au": "AU17",
+   "regime": "subtle",
+   "dataset": "bp4dplus",
+   "subject_id": "F079",
+   "frame_key": "F079/T1/799.jpg",
+   "neutral_frame_key": "F079/T1/822.jpg"
+  },
+  {
+   "trial_id": "T0174",
+   "sample_id": "disfa_SN030_AU12_salient_SN030_2598_neg",
+   "au": "AU12",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/2598.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0120",
+   "sample_id": "disfa_SN029_AU1_salient_SN029_2216_neg",
+   "au": "AU1",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2216.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0143",
+   "sample_id": "disfa_SN030_AU5_salient_SN030_1404_neg",
+   "au": "AU5",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/1404.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0070",
+   "sample_id": "bp4d_M016_AU14_subtle_M016_T1_466_neg",
+   "au": "AU14",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M016",
+   "frame_key": "M016/T1/466.jpg",
+   "neutral_frame_key": "M016/T1/505.jpg"
+  },
+  {
+   "trial_id": "T0034",
+   "sample_id": "bp4d_F022_AU6_subtle_F022_T1_1389_pos",
+   "au": "AU6",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "F022",
+   "frame_key": "F022/T1/1389.jpg",
+   "neutral_frame_key": "F022/T2/639.jpg"
+  },
+  {
+   "trial_id": "T0181",
+   "sample_id": "bp4d_M016_AU14_salient_M016_T1_581_neg",
+   "au": "AU14",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M016",
+   "frame_key": "M016/T1/581.jpg",
+   "neutral_frame_key": "M016/T1/505.jpg"
+  },
+  {
+   "trial_id": "T0130",
+   "sample_id": "disfa_SN030_AU4_salient_SN030_3356_pos",
+   "au": "AU4",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/3356.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0117",
+   "sample_id": "disfa_SN030_AU1_salient_SN030_4182_neg",
+   "au": "AU1",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/4182.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0139",
+   "sample_id": "disfa_SN030_AU5_salient_SN030_2244_neg",
+   "au": "AU5",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/2244.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0076",
+   "sample_id": "disfa_SN028_AU15_subtle_SN028_3156_neg",
+   "au": "AU15",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/3156.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0099",
+   "sample_id": "disfa_SN032_AU25_subtle_SN032_2771_neg",
+   "au": "AU25",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/2771.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0104",
+   "sample_id": "disfa_SN032_AU25_subtle_SN032_3693_neg",
+   "au": "AU25",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/3693.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0008",
+   "sample_id": "disfa_SN029_AU1_subtle_SN029_886_neg",
+   "au": "AU1",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/886.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0005",
+   "sample_id": "disfa_SN030_AU1_subtle_SN030_1163_neg",
+   "au": "AU1",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/1163.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0206",
+   "sample_id": "disfa_SN030_AU20_salient_SN030_4767_neg",
+   "au": "AU20",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/4767.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0020",
+   "sample_id": "disfa_SN032_AU4_subtle_SN032_2617_neg",
+   "au": "AU4",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/2617.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0068",
+   "sample_id": "bp4d_F022_AU14_subtle_F022_T7_522_neg",
+   "au": "AU14",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "F022",
+   "frame_key": "F022/T7/522.jpg",
+   "neutral_frame_key": "F022/T2/639.jpg"
+  },
+  {
+   "trial_id": "T0182",
+   "sample_id": "bp4d_M017_AU14_salient_M017_T3_52_neg",
+   "au": "AU14",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M017",
+   "frame_key": "M017/T3/52.jpg",
+   "neutral_frame_key": "M017/T2/1337.jpg"
+  },
+  {
+   "trial_id": "T0036",
+   "sample_id": "disfa_SN032_AU6_subtle_SN032_4589_neg",
+   "au": "AU6",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/4589.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0072",
+   "sample_id": "bp4dplus_M056_AU14_subtle_M056_T1_1068_neg",
+   "au": "AU14",
+   "regime": "subtle",
+   "dataset": "bp4dplus",
+   "subject_id": "M056",
+   "frame_key": "M056/T1/1068.jpg",
+   "neutral_frame_key": "M056/T8/1244.jpg"
+  },
+  {
+   "trial_id": "T0021",
+   "sample_id": "disfa_SN029_AU4_subtle_SN029_1100_neg",
+   "au": "AU4",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/1100.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0045",
+   "sample_id": "disfa_SN028_AU9_subtle_SN028_1055_neg",
+   "au": "AU9",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/1055.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0028",
+   "sample_id": "disfa_SN032_AU5_subtle_SN032_50_neg",
+   "au": "AU5",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/50.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0167",
+   "sample_id": "bp4d_M002_AU10_salient_M002_T6_437_neg",
+   "au": "AU10",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M002",
+   "frame_key": "M002/T6/437.jpg",
+   "neutral_frame_key": "M002/T1/296.jpg"
+  },
+  {
+   "trial_id": "T0163",
+   "sample_id": "bp4d_M017_AU10_salient_M017_T5_786_neg",
+   "au": "AU10",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M017",
+   "frame_key": "M017/T5/786.jpg",
+   "neutral_frame_key": "M017/T2/1337.jpg"
+  },
+  {
+   "trial_id": "T0178",
+   "sample_id": "bp4d_F021_AU14_salient_F021_T4_634_pos",
+   "au": "AU14",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "F021",
+   "frame_key": "F021/T4/634.jpg",
+   "neutral_frame_key": "F021/T2/1271.jpg"
+  },
+  {
+   "trial_id": "T0115",
+   "sample_id": "disfa_SN029_AU1_salient_SN029_1626_neg",
+   "au": "AU1",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/1626.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0191",
+   "sample_id": "disfa_SN028_AU15_salient_SN028_4416_neg",
+   "au": "AU15",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/4416.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0123",
+   "sample_id": "disfa_SN028_AU2_salient_SN028_1568_neg",
+   "au": "AU2",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/1568.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0165",
+   "sample_id": "bp4d_M001_AU10_salient_M001_T1_728_neg",
+   "au": "AU10",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M001",
+   "frame_key": "M001/T1/728.jpg",
+   "neutral_frame_key": "M001/T2/369.jpg"
+  },
+  {
+   "trial_id": "T0035",
+   "sample_id": "disfa_SN031_AU6_subtle_SN031_2291_neg",
+   "au": "AU6",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/2291.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0093",
+   "sample_id": "disfa_SN030_AU20_subtle_SN030_275_neg",
+   "au": "AU20",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/275.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0071",
+   "sample_id": "bp4dplus_M058_AU14_subtle_M058_T1_473_neg",
+   "au": "AU14",
+   "regime": "subtle",
+   "dataset": "bp4dplus",
+   "subject_id": "M058",
+   "frame_key": "M058/T1/473.jpg",
+   "neutral_frame_key": "M058/T7/1329.jpg"
+  },
+  {
+   "trial_id": "T0112",
+   "sample_id": "disfa_SN032_AU26_subtle_SN032_3439_neg",
+   "au": "AU26",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/3439.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0202",
+   "sample_id": "disfa_SN029_AU20_salient_SN029_1282_pos",
+   "au": "AU20",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/1282.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0064",
+   "sample_id": "bp4dplus_M057_AU12_subtle_M057_T7_1003_neg",
+   "au": "AU12",
+   "regime": "subtle",
+   "dataset": "bp4dplus",
+   "subject_id": "M057",
+   "frame_key": "M057/T7/1003.jpg",
+   "neutral_frame_key": "M057/T7/979.jpg"
+  },
+  {
+   "trial_id": "T0157",
+   "sample_id": "disfa_SN031_AU9_salient_SN031_2390_neg",
+   "au": "AU9",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/2390.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0222",
+   "sample_id": "disfa_SN031_AU26_salient_SN031_4169_neg",
+   "au": "AU26",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/4169.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0044",
+   "sample_id": "disfa_SN029_AU9_subtle_SN029_2350_neg",
+   "au": "AU9",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2350.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0110",
+   "sample_id": "disfa_SN030_AU26_subtle_SN030_4040_neg",
+   "au": "AU26",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/4040.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0081",
+   "sample_id": "bp4d_M017_AU17_subtle_M017_T7_1148_pos",
+   "au": "AU17",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M017",
+   "frame_key": "M017/T7/1148.jpg",
+   "neutral_frame_key": "M017/T2/1337.jpg"
+  },
+  {
+   "trial_id": "T0094",
+   "sample_id": "disfa_SN028_AU20_subtle_SN028_765_neg",
+   "au": "AU20",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/765.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0195",
+   "sample_id": "bp4d_M018_AU17_salient_M018_T2_436_neg",
+   "au": "AU17",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M018",
+   "frame_key": "M018/T2/436.jpg",
+   "neutral_frame_key": "M018/T6/657.jpg"
+  },
+  {
+   "trial_id": "T0145",
+   "sample_id": "bp4d_M002_AU6_salient_M002_T6_881_pos",
+   "au": "AU6",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M002",
+   "frame_key": "M002/T6/881.jpg",
+   "neutral_frame_key": "M002/T1/296.jpg"
+  },
+  {
+   "trial_id": "T0040",
+   "sample_id": "bp4d_M018_AU6_subtle_M018_T1_37_neg",
+   "au": "AU6",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M018",
+   "frame_key": "M018/T1/37.jpg",
+   "neutral_frame_key": "M018/T6/657.jpg"
+  },
+  {
+   "trial_id": "T0150",
+   "sample_id": "bp4d_M018_AU6_salient_M018_T8_2_neg",
+   "au": "AU6",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M018",
+   "frame_key": "M018/T8/2.jpg",
+   "neutral_frame_key": "M018/T6/657.jpg"
+  },
+  {
+   "trial_id": "T0215",
+   "sample_id": "disfa_SN028_AU25_salient_SN028_624_neg",
+   "au": "AU25",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/624.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0201",
+   "sample_id": "disfa_SN030_AU20_salient_SN030_1727_pos",
+   "au": "AU20",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/1727.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0179",
+   "sample_id": "bp4d_F023_AU14_salient_F023_T3_82_neg",
+   "au": "AU14",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "F023",
+   "frame_key": "F023/T3/82.jpg",
+   "neutral_frame_key": "F023/T2/1598.jpg"
+  },
+  {
+   "trial_id": "T0116",
+   "sample_id": "disfa_SN032_AU1_salient_SN032_4632_neg",
+   "au": "AU1",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/4632.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0180",
+   "sample_id": "bp4d_F022_AU14_salient_F022_T6_7_neg",
+   "au": "AU14",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "F022",
+   "frame_key": "F022/T6/7.jpg",
+   "neutral_frame_key": "F022/T2/639.jpg"
+  },
+  {
+   "trial_id": "T0082",
+   "sample_id": "bp4d_F022_AU17_subtle_F022_T2_325_pos",
+   "au": "AU17",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "F022",
+   "frame_key": "F022/T2/325.jpg",
+   "neutral_frame_key": "F022/T2/639.jpg"
+  },
+  {
+   "trial_id": "T0199",
+   "sample_id": "bp4dplus_F080_AU17_salient_F080_T7_428_neg",
+   "au": "AU17",
+   "regime": "salient",
+   "dataset": "bp4dplus",
+   "subject_id": "F080",
+   "frame_key": "F080/T7/428.jpg",
+   "neutral_frame_key": "F080/T8/1474.jpg"
+  },
+  {
+   "trial_id": "T0185",
+   "sample_id": "disfa_SN030_AU15_salient_SN030_1805_pos",
+   "au": "AU15",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/1805.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0159",
+   "sample_id": "disfa_SN032_AU9_salient_SN032_865_neg",
+   "au": "AU9",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/865.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0073",
+   "sample_id": "disfa_SN030_AU15_subtle_SN030_4531_pos",
+   "au": "AU15",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/4531.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0183",
+   "sample_id": "bp4d_M002_AU14_salient_M002_T4_734_neg",
+   "au": "AU14",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M002",
+   "frame_key": "M002/T4/734.jpg",
+   "neutral_frame_key": "M002/T1/296.jpg"
+  },
+  {
+   "trial_id": "T0061",
+   "sample_id": "bp4d_M016_AU12_subtle_M016_T7_882_neg",
+   "au": "AU12",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M016",
+   "frame_key": "M016/T7/882.jpg",
+   "neutral_frame_key": "M016/T1/505.jpg"
+  },
+  {
+   "trial_id": "T0168",
+   "sample_id": "bp4dplus_M055_AU10_salient_M055_T8_1245_neg",
+   "au": "AU10",
+   "regime": "salient",
+   "dataset": "bp4dplus",
+   "subject_id": "M055",
+   "frame_key": "M055/T8/1245.jpg",
+   "neutral_frame_key": "M055/T7/623.jpg"
+  },
+  {
+   "trial_id": "T0211",
+   "sample_id": "disfa_SN030_AU25_salient_SN030_3907_neg",
+   "au": "AU25",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/3907.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0033",
+   "sample_id": "bp4d_F021_AU6_subtle_F021_T7_1559_pos",
+   "au": "AU6",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "F021",
+   "frame_key": "F021/T7/1559.jpg",
+   "neutral_frame_key": "F021/T2/1271.jpg"
+  },
+  {
+   "trial_id": "T0092",
+   "sample_id": "disfa_SN029_AU20_subtle_SN029_1001_neg",
+   "au": "AU20",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/1001.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0085",
+   "sample_id": "bp4d_M016_AU17_subtle_M016_T5_806_neg",
+   "au": "AU17",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M016",
+   "frame_key": "M016/T5/806.jpg",
+   "neutral_frame_key": "M016/T1/505.jpg"
+  },
+  {
+   "trial_id": "T0125",
+   "sample_id": "disfa_SN032_AU2_salient_SN032_3196_neg",
+   "au": "AU2",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/3196.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0149",
+   "sample_id": "bp4d_F021_AU6_salient_F021_T1_174_neg",
+   "au": "AU6",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "F021",
+   "frame_key": "F021/T1/174.jpg",
+   "neutral_frame_key": "F021/T2/1271.jpg"
+  },
+  {
+   "trial_id": "T0051",
+   "sample_id": "bp4dplus_M056_AU10_subtle_M056_T7_637_neg",
+   "au": "AU10",
+   "regime": "subtle",
+   "dataset": "bp4dplus",
+   "subject_id": "M056",
+   "frame_key": "M056/T7/637.jpg",
+   "neutral_frame_key": "M056/T8/1244.jpg"
+  },
+  {
+   "trial_id": "T0026",
+   "sample_id": "disfa_SN029_AU5_subtle_SN029_2247_pos",
+   "au": "AU5",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2247.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0200",
+   "sample_id": "disfa_SN029_AU17_salient_SN029_2548_neg",
+   "au": "AU17",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2548.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0018",
+   "sample_id": "disfa_SN031_AU4_subtle_SN031_1750_pos",
+   "au": "AU4",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/1750.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0196",
+   "sample_id": "bp4d_M002_AU17_salient_M002_T7_1228_neg",
+   "au": "AU17",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M002",
+   "frame_key": "M002/T7/1228.jpg",
+   "neutral_frame_key": "M002/T1/296.jpg"
+  },
+  {
+   "trial_id": "T0075",
+   "sample_id": "disfa_SN029_AU15_subtle_SN029_3439_neg",
+   "au": "AU15",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/3439.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0019",
+   "sample_id": "disfa_SN030_AU4_subtle_SN030_4548_neg",
+   "au": "AU4",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/4548.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0213",
+   "sample_id": "disfa_SN032_AU25_salient_SN032_744_neg",
+   "au": "AU25",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/744.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0207",
+   "sample_id": "disfa_SN028_AU20_salient_SN028_1380_neg",
+   "au": "AU20",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/1380.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0119",
+   "sample_id": "disfa_SN032_AU1_salient_SN032_1581_neg",
+   "au": "AU1",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/1581.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0217",
+   "sample_id": "disfa_SN032_AU26_salient_SN032_2084_pos",
+   "au": "AU26",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/2084.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0193",
+   "sample_id": "bp4d_F022_AU17_salient_F022_T5_576_pos",
+   "au": "AU17",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "F022",
+   "frame_key": "F022/T5/576.jpg",
+   "neutral_frame_key": "F022/T2/639.jpg"
+  },
+  {
+   "trial_id": "T0014",
+   "sample_id": "disfa_SN030_AU2_subtle_SN030_1106_neg",
+   "au": "AU2",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/1106.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0146",
+   "sample_id": "bp4d_M016_AU6_salient_M016_T4_463_pos",
+   "au": "AU6",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M016",
+   "frame_key": "M016/T4/463.jpg",
+   "neutral_frame_key": "M016/T1/505.jpg"
+  },
+  {
+   "trial_id": "T0172",
+   "sample_id": "bp4d_M001_AU12_salient_M001_T1_890_neg",
+   "au": "AU12",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "M001",
+   "frame_key": "M001/T1/890.jpg",
+   "neutral_frame_key": "M001/T2/369.jpg"
+  },
+  {
+   "trial_id": "T0047",
+   "sample_id": "disfa_SN030_AU9_subtle_SN030_3154_neg",
+   "au": "AU9",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/3154.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0030",
+   "sample_id": "disfa_SN029_AU5_subtle_SN029_2421_neg",
+   "au": "AU5",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2421.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0050",
+   "sample_id": "bp4dplus_F080_AU10_subtle_F080_T7_490_pos",
+   "au": "AU10",
+   "regime": "subtle",
+   "dataset": "bp4dplus",
+   "subject_id": "F080",
+   "frame_key": "F080/T7/490.jpg",
+   "neutral_frame_key": "F080/T8/1474.jpg"
+  },
+  {
+   "trial_id": "T0065",
+   "sample_id": "bp4d_F023_AU14_subtle_F023_T5_415_pos",
+   "au": "AU14",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "F023",
+   "frame_key": "F023/T5/415.jpg",
+   "neutral_frame_key": "F023/T2/1598.jpg"
+  },
+  {
+   "trial_id": "T0158",
+   "sample_id": "disfa_SN028_AU9_salient_SN028_2239_neg",
+   "au": "AU9",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/2239.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0057",
+   "sample_id": "bp4dplus_F079_AU12_subtle_F079_T1_880_pos",
+   "au": "AU12",
+   "regime": "subtle",
+   "dataset": "bp4dplus",
+   "subject_id": "F079",
+   "frame_key": "F079/T1/880.jpg",
+   "neutral_frame_key": "F079/T1/822.jpg"
+  },
+  {
+   "trial_id": "T0048",
+   "sample_id": "disfa_SN029_AU9_subtle_SN029_4535_neg",
+   "au": "AU9",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/4535.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0042",
+   "sample_id": "disfa_SN032_AU9_subtle_SN032_4566_pos",
+   "au": "AU9",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/4566.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0037",
+   "sample_id": "bp4d_M016_AU6_subtle_M016_T8_37_neg",
+   "au": "AU6",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M016",
+   "frame_key": "M016/T8/37.jpg",
+   "neutral_frame_key": "M016/T1/505.jpg"
+  },
+  {
+   "trial_id": "T0132",
+   "sample_id": "disfa_SN032_AU4_salient_SN032_3077_neg",
+   "au": "AU4",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/3077.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0166",
+   "sample_id": "bp4d_F021_AU10_salient_F021_T3_67_neg",
+   "au": "AU10",
+   "regime": "salient",
+   "dataset": "bp4d",
+   "subject_id": "F021",
+   "frame_key": "F021/T3/67.jpg",
+   "neutral_frame_key": "F021/T2/1271.jpg"
+  },
+  {
+   "trial_id": "T0106",
+   "sample_id": "disfa_SN032_AU26_subtle_SN032_4587_pos",
+   "au": "AU26",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/4587.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0055",
+   "sample_id": "bp4d_M017_AU10_subtle_M017_T7_1252_neg",
+   "au": "AU10",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "M017",
+   "frame_key": "M017/T7/1252.jpg",
+   "neutral_frame_key": "M017/T2/1337.jpg"
+  },
+  {
+   "trial_id": "T0089",
+   "sample_id": "disfa_SN031_AU20_subtle_SN031_2513_pos",
+   "au": "AU20",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/2513.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0186",
+   "sample_id": "disfa_SN028_AU15_salient_SN028_2233_pos",
+   "au": "AU15",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/2233.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0190",
+   "sample_id": "disfa_SN029_AU15_salient_SN029_4236_neg",
+   "au": "AU15",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/4236.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0192",
+   "sample_id": "disfa_SN031_AU15_salient_SN031_2012_neg",
+   "au": "AU15",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/2012.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0054",
+   "sample_id": "bp4d_F022_AU10_subtle_F022_T1_1306_neg",
+   "au": "AU10",
+   "regime": "subtle",
+   "dataset": "bp4d",
+   "subject_id": "F022",
+   "frame_key": "F022/T1/1306.jpg",
+   "neutral_frame_key": "F022/T2/639.jpg"
+  },
+  {
+   "trial_id": "T0079",
+   "sample_id": "disfa_SN029_AU15_subtle_SN029_2159_neg",
+   "au": "AU15",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2159.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0022",
+   "sample_id": "disfa_SN031_AU4_subtle_SN031_1390_neg",
+   "au": "AU4",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN031",
+   "frame_key": "SN031/1390.jpg",
+   "neutral_frame_key": "SN031/3628.jpg"
+  },
+  {
+   "trial_id": "T0141",
+   "sample_id": "disfa_SN030_AU5_salient_SN030_3569_neg",
+   "au": "AU5",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/3569.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0138",
+   "sample_id": "disfa_SN030_AU5_salient_SN030_1306_pos",
+   "au": "AU5",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/1306.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0101",
+   "sample_id": "disfa_SN028_AU25_subtle_SN028_2753_neg",
+   "au": "AU25",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN028",
+   "frame_key": "SN028/2753.jpg",
+   "neutral_frame_key": "SN028/3702.jpg"
+  },
+  {
+   "trial_id": "T0153",
+   "sample_id": "disfa_SN032_AU9_salient_SN032_1622_pos",
+   "au": "AU9",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN032",
+   "frame_key": "SN032/1622.jpg",
+   "neutral_frame_key": "SN032/3555.jpg"
+  },
+  {
+   "trial_id": "T0147",
+   "sample_id": "disfa_SN029_AU6_salient_SN029_2500_neg",
+   "au": "AU6",
+   "regime": "salient",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/2500.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0002",
+   "sample_id": "disfa_SN030_AU1_subtle_SN030_1494_pos",
+   "au": "AU1",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/1494.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  },
+  {
+   "trial_id": "T0011",
+   "sample_id": "disfa_SN029_AU2_subtle_SN029_3470_neg",
+   "au": "AU2",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN029",
+   "frame_key": "SN029/3470.jpg",
+   "neutral_frame_key": "SN029/3.jpg"
+  },
+  {
+   "trial_id": "T0032",
+   "sample_id": "disfa_SN030_AU5_subtle_SN030_831_neg",
+   "au": "AU5",
+   "regime": "subtle",
+   "dataset": "disfa",
+   "subject_id": "SN030",
+   "frame_key": "SN030/831.jpg",
+   "neutral_frame_key": "SN030/3055.jpg"
+  }
+ ]
+}
