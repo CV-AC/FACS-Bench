@@ -2,12 +2,16 @@
 
 Welcome to use the code from our paper "Are VLMs Ready for Facial Action Coding? FACS-Bench for Diagnosing Action Unit Detection Failures".
 
+<p align="center">
 Yan Jiang<sup>1,2</sup>, Hao Yu<sup>1,2</sup>, Mengting Wei<sup>1,2</sup>, Licai Sun<sup>1,2</sup>, Hui Wei<sup>1,2</sup>, Haoyu Chen<sup>2</sup>, Guoying Zhao<sup>1,2,✉</sup>
+</p>
 
+<p align="center">
 <sup>1</sup>ELLIS Institute Finland<br>
 <sup>2</sup>Center for Machine Vision and Signal Analysis (CMVS), University of Oulu<br>
 <sup>✉</sup>Corresponding author<br>
 {yan.jiang, guoying.zhao}@oulu.fi
+</p>
 
 [Project Page](https://cv-ac.github.io/FACS-Bench)
 
